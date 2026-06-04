@@ -1,6 +1,6 @@
 # Security Policy
 
-Evolution Foundation takes the security of Evo CRM Core Service seriously. We
+Evolution Foundation takes the security of InovChat Core Service seriously. We
 appreciate your efforts to responsibly disclose any vulnerabilities you find.
 
 ## Reporting a Vulnerability
@@ -15,7 +15,7 @@ Instead, report them privately through one of the following channels:
    repository to submit a private advisory.
 
 2. **Email** — send your report to **suporte@evofoundation.com.br** with the
-   subject line `[SECURITY] Evo CRM Core Service — <brief description>`.
+   subject line `[SECURITY] InovChat Core Service — <brief description>`.
 
 ### What to include
 

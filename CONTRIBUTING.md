@@ -1,6 +1,6 @@
-# Contributing to Evo CRM Core Service
+# Contributing to InovChat Core Service
 
-Thanks for your interest in contributing to Evo CRM Core Service! This document
+Thanks for your interest in contributing to InovChat Core Service! This document
 outlines how to contribute effectively.
 
 ## Code of Conduct
@@ -81,7 +81,7 @@ governed separately by [TRADEMARKS.md](./TRADEMARKS.md).
 - **Documentation**: [docs.evolutionfoundation.com.br](https://docs.evolutionfoundation.com.br)
 - **Email**: suporte@evofoundation.com.br
 
-Thanks for helping make Evo CRM Core Service better!
+Thanks for helping make InovChat Core Service better!
 
 ---
 

@@ -4,10 +4,10 @@
   </a>
 </p>
 
-<h1 align="center">Evo CRM Core Service</h1>
+<h1 align="center">InovChat Core Service</h1>
 
 <p align="center">
-  Agent management, custom tools, API keys and folder organization service for the Evo CRM Community.
+  Agent management, custom tools, API keys and folder organization service for the InovChat Community.
 </p>
 
 <p align="center">
@@ -28,13 +28,13 @@
 
 ## About
 
-**Evo CRM Core Service** is the agent management microservice of the Evo CRM Community. Built in Go with the Gin framework, it provides agent CRUD, custom HTTP tools for agents, MCP server registration, API key management, and workspace organization through folders and shares.
+**InovChat Core Service** is the agent management microservice of the InovChat Community. Built in Go with the Gin framework, it provides agent CRUD, custom HTTP tools for agents, MCP server registration, API key management, and workspace organization through folders and shares.
 
 The service shares its PostgreSQL database with the CRM backend (`evo-ai-crm-community`), using the `evo_core_` table prefix to avoid conflicts.
 
-## Part of the Evo CRM Community
+## Part of the InovChat Community
 
-Evo CRM Core Service is part of the [Evo CRM Community](https://github.com/evolution-foundation/evo-crm-community) ecosystem maintained by Evolution Foundation. To use the full stack, clone the umbrella repository with submodules:
+InovChat Core Service is part of the [InovChat Community](https://github.com/evolution-foundation/evo-crm-community) ecosystem maintained by Evolution Foundation. To use the full stack, clone the umbrella repository with submodules:
 
 ```bash
 git clone --recurse-submodules git@github.com:evolution-foundation/evo-crm-community.git
@@ -267,11 +267,11 @@ For security issues, **do not open a public issue**. Email **suporte@evofoundati
 
 ## License
 
-Evo CRM Core Service is licensed under the Apache License 2.0. See [LICENSE](./LICENSE) for details.
+InovChat Core Service is licensed under the Apache License 2.0. See [LICENSE](./LICENSE) for details.
 
 ## Trademarks
 
-"Evolution Foundation", "Evolution" and "Evo CRM Core Service" are trademarks of Evolution Foundation. See [TRADEMARKS.md](./TRADEMARKS.md) for the brand assets policy.
+"Evolution Foundation", "Evolution" and "InovChat Core Service" are trademarks of Evolution Foundation. See [TRADEMARKS.md](./TRADEMARKS.md) for the brand assets policy.
 
 Third-party attributions are documented in [NOTICE](./NOTICE).
 
